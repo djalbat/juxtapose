@@ -1,10 +1,10 @@
 "use strict";
 
-import { InputElement } from "easy";
+import { Input } from "easy";
 
 import { EMPTY_STRING } from "../../constants";
 
-export default class PasswordInput extends InputElement {
+export default class PasswordInput extends Input {
   getPassword() {
     const value = this.getValue(),
           password = value; ///
